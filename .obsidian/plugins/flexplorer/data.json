@@ -5,6 +5,7 @@
       "isHidden": false,
       "sortOrder": "default",
       "customOrder": [
+        "TEST3.md",
         "index.md",
         "TEST2.md",
         "TEST.md",
@@ -256,7 +257,13 @@
       "isPinned": false,
       "isHidden": false,
       "ctime": 1797460410819,
-      "mtime": 1797460410819
+      "mtime": 1797460419041
+    },
+    "TEST3.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797460769508,
+      "mtime": 1797460769508
     }
   },
   "showHidden": false,
