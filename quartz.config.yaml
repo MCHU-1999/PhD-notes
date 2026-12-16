@@ -1,22 +1,27 @@
-# Put this at the root of your vault repo, next to .github/
-# Only notes with `publish: true` in their frontmatter end up on the site.
+# Quartz v5 config, used by .github/workflows/deploy.yml (quartz-community/action).
+# Only notes with `publish: true` in their frontmatter end up on the website.
+# Note: this repo is public, so every committed note is still readable on GitHub.
 extends: default
 
 configuration:
-  pageTitle: "My notes"                    # change
-  baseUrl: USERNAME.github.io/REPO-NAME    # change: your Pages address, without https://
+  pageTitle: "PhD notes"
+  baseUrl: mchu-1999.github.io/PhD-notes
   # Default is "all": every image/PDF/file in the vault would be published,
-  # even ones only your private notes use. "referenced" keeps only the files
+  # even ones only unpublished notes use. "referenced" keeps only the files
   # that published notes embed or link to.
   publishAssets: "referenced"
-  # Optional: folders never even read by Quartz (fast-glob patterns)
-  # ignorePatterns:
-  #   - "Journal"
-  #   - "**/private"
+  # Folders/files Quartz never reads (fast-glob, case-sensitive).
+  # Setting this list replaces Quartz's defaults, so they are re-listed here.
+  ignorePatterns:
+    - .obsidian
+    - private
+    - templates
+    - Templates
+    - .github
+    - .trash
+    - README.md
 
 plugins:
-  # ExplicitPublish ships in the default config but is disabled; this turns it on.
-  # Check that the `source` below matches the ExplicitPublish entry in
-  # quartz.config.default.yaml of the Quartz version you build with.
+  # Ships in the default config but disabled; this turns it on.
   - source: "@quartz-community/explicit-publish"
     enabled: true
