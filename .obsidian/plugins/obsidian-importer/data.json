@@ -1,0 +1,23 @@
+{
+  "secrets": {
+    "notion-api": "433d872b-594c-81ab-afc6-00378b6fb555"
+  },
+  "outputLocations": {},
+  "outputSettings": {
+    "notion-api": {
+      "folder": "",
+      "attachments": {
+        "mode": "subfolder",
+        "path": "attachments"
+      },
+      "duplicates": "update",
+      "saveSourceId": true,
+      "idProperty": "notion-id",
+      "template": "",
+      "titleTemplate": "{{title}}"
+    }
+  },
+  "onenoteAttachments": {},
+  "sourceFolders": {},
+  "lastSourceFolder": ""
+}

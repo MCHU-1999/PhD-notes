@@ -1,0 +1,11 @@
+{
+  "showRibbon": false,
+  "theme": "moonstone",
+  "accentColor": "#8b5cf6",
+  "cssTheme": "Velocity",
+  "showViewHeader": true,
+  "nativeMenus": false,
+  "enabledCssSnippets": [
+    "codeblock-fix"
+  ]
+}

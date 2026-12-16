@@ -1,0 +1,257 @@
+{
+  "items": {
+    "/": {
+      "isPinned": false,
+      "isHidden": false,
+      "sortOrder": "default",
+      "customOrder": [
+        "TEST.md",
+        "quartz.config.yaml",
+        "Templates",
+        "Pasted image 20261216090707.png",
+        "Pasted image 20261216085834.png",
+        "Pasted image 20261215134120.png",
+        "Pasted image 20261215111713.png",
+        "Change mapped to modalities.md",
+        "16-12 Meeting.md",
+        "PhD.md",
+        "Meeting Notes",
+        "BD-TOPO",
+        "MicMac",
+        "Jean-Zay.md",
+        "Points2Prints.md",
+        "UV.md",
+        "README.md"
+      ]
+    },
+    "BD-TOPO": {
+      "isPinned": false,
+      "isHidden": false,
+      "sortOrder": "default",
+      "customOrder": [
+        "BD-TOPO.md",
+        "BD-TOPO x RNB — notes.md",
+        "BDUni for beginners.md",
+        "ign_change_detection_articles_EN.md",
+        "IGN_change_detection_roadmap_EN.md",
+        "SV3D_change_detection_action_plan_EN.md"
+      ]
+    },
+    "BD-TOPO/BD-TOPO x RNB — notes.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797005385209,
+      "mtime": 1794830400000
+    },
+    "BD-TOPO/BD-TOPO.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797005395731,
+      "mtime": 1797183349021
+    },
+    "BD-TOPO/BDUni for beginners.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797005383202,
+      "mtime": 1794842340000
+    },
+    "BD-TOPO/IGN_change_detection_roadmap_EN.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797005395209,
+      "mtime": 1794988320000
+    },
+    "BD-TOPO/SV3D_change_detection_action_plan_EN.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797005393639,
+      "mtime": 1794988560000
+    },
+    "BD-TOPO/ign_change_detection_articles_EN.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797005379162,
+      "mtime": 1794830340000
+    },
+    "Jean-Zay.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797005349335,
+      "mtime": 1797342524594
+    },
+    "Meeting Notes": {
+      "isPinned": false,
+      "isHidden": false,
+      "sortOrder": "default",
+      "customOrder": [
+        "1st Meeting - 07-10.md",
+        "9-12 Meeting.md",
+        "Meeting - 06-11.md",
+        "Meeting - 14-10.md",
+        "Meeting - 21-10.md",
+        "Meeting Notes.md",
+        "Re-align 26 Nov.md"
+      ]
+    },
+    "Meeting Notes/1st Meeting - 07-10.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797005353837,
+      "mtime": 1791879900000
+    },
+    "Meeting Notes/9-12 Meeting.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797005360507,
+      "mtime": 1796821920000
+    },
+    "Meeting Notes/Meeting - 06-11.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797005357528,
+      "mtime": 1794816960000
+    },
+    "Meeting Notes/Meeting - 14-10.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797005355689,
+      "mtime": 1792139460000
+    },
+    "Meeting Notes/Meeting - 21-10.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797005356593,
+      "mtime": 1793181000000
+    },
+    "Meeting Notes/Meeting Notes.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797005360517,
+      "mtime": 1797184677839
+    },
+    "Meeting Notes/Re-align 26 Nov.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797005359207,
+      "mtime": 1796767380000
+    },
+    "MicMac": {
+      "isPinned": false,
+      "isHidden": false,
+      "sortOrder": "default",
+      "customOrder": [
+        "C3DC_PIMs2Mnt_outputs.md",
+        "MicMac.md"
+      ]
+    },
+    "MicMac/C3DC_PIMs2Mnt_outputs.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797005376200,
+      "mtime": 1794488760000
+    },
+    "MicMac/MicMac.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797005376212,
+      "mtime": 1794486600000
+    },
+    "PhD.md": {
+      "isPinned": true,
+      "isHidden": false,
+      "ctime": 1797005409433,
+      "mtime": 1797253954537
+    },
+    "Points2Prints.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797005399327,
+      "mtime": 1796820840000
+    },
+    "README.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797184921679,
+      "mtime": 1797238515816
+    },
+    "UV.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797005370645,
+      "mtime": 1794827940000
+    },
+    "16-12 Meeting.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797254569808,
+      "mtime": 1797415716764
+    },
+    "Change mapped to modalities.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797267760797,
+      "mtime": 1797267795747
+    },
+    "Pasted image 20261215111713.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797329833658,
+      "mtime": 1797329833658
+    },
+    "Pasted image 20261215134120.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797338480437,
+      "mtime": 1797338480437
+    },
+    "Pasted image 20261216085834.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797407914880,
+      "mtime": 1797407914880
+    },
+    "Pasted image 20261216090707.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797408427689,
+      "mtime": 1797408427689
+    },
+    "Templates": {
+      "isPinned": false,
+      "isHidden": false,
+      "sortOrder": "default",
+      "customOrder": [
+        "Default.md"
+      ],
+      "ctime": 1797453047461,
+      "mtime": 1797453047461
+    },
+    "Templates/Default.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797453053555,
+      "mtime": 1797453095452
+    },
+    "quartz.config.yaml": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797457587361,
+      "mtime": 1797457587361
+    },
+    "TEST.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797457688466,
+      "mtime": 1797457688878
+    }
+  },
+  "showHidden": false,
+  "hidePatterns": [],
+  "newItemPlacement": "top",
+  "copyPlacement": "above",
+  "persistOrderOnCreateDelete": true,
+  "trackFileTimestamps": true,
+  "showFolderSortIndicators": true,
+  "defaultSortOrder": "custom",
+  "debugMode": false
+}

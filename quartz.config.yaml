@@ -1,0 +1,22 @@
+# Put this at the root of your vault repo, next to .github/
+# Only notes with `publish: true` in their frontmatter end up on the site.
+extends: default
+
+configuration:
+  pageTitle: "My notes"                    # change
+  baseUrl: USERNAME.github.io/REPO-NAME    # change: your Pages address, without https://
+  # Default is "all": every image/PDF/file in the vault would be published,
+  # even ones only your private notes use. "referenced" keeps only the files
+  # that published notes embed or link to.
+  publishAssets: "referenced"
+  # Optional: folders never even read by Quartz (fast-glob patterns)
+  # ignorePatterns:
+  #   - "Journal"
+  #   - "**/private"
+
+plugins:
+  # ExplicitPublish ships in the default config but is disabled; this turns it on.
+  # Check that the `source` below matches the ExplicitPublish entry in
+  # quartz.config.default.yaml of the Quartz version you build with.
+  - source: "@quartz-community/explicit-publish"
+    enabled: true

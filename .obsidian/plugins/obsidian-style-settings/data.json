@@ -1,0 +1,17 @@
+{
+  "obsidian-velocity-config@@disable-list-styling": true,
+  "obsidian-velocity-config@@disable-naked-embeds": false,
+  "obsidian-velocity-config@@improve-pinned-tabs": false,
+  "obsidian-velocity@@theme-paint-light": "jetblue",
+  "obsidian-velocity@@vl-layout-padding": "6px",
+  "obsidian-velocity@@line-height-normal": "1.5",
+  "obsidian-velocity@@enable-special-text": false,
+  "obsidian-velocity@@enable-special-code": true,
+  "obsidian-velocity@@override-default-font": false,
+  "obsidian-velocity@@titlebar-button-visibility": "none",
+  "obsidian-velocity-config@@disable-callout-styling": true,
+  "obsidian-velocity-config@@disable-custom-icons": false,
+  "obsidian-velocity-config@@restore-indent-guide": false,
+  "obsidian-velocity-config@@disable-hover-header": false,
+  "obsidian-velocity-config@@disable-autohide": false
+}

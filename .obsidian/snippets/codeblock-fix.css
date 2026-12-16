@@ -1,0 +1,85 @@
+/* =========================================================
+   Live Preview spacing (match reading view)
+   ========================================================= */
+.markdown-source-view.mod-cm6 {
+  --lp-heading-space: 1.375em;   /* space above headings */
+  --lp-heading-after: 0.375em;   /* space below headings */
+  --lp-list-space: 0.125em;      /* gap between list items */
+  --lp-block-gap: 0.75rem;       /* gap around code blocks and callouts */
+}
+
+.markdown-source-view.mod-cm6 .cm-content {
+  line-height: var(--line-height-normal);
+}
+
+/* Headings */
+.markdown-source-view.mod-cm6 .cm-line.HyperMD-header {
+  padding-top: var(--lp-heading-space);
+  padding-bottom: var(--lp-heading-after);
+}
+.markdown-source-view.mod-cm6 .cm-content > .cm-line.HyperMD-header:first-child {
+  padding-top: 0;
+}
+
+/* Lists */
+.markdown-source-view.mod-cm6 .cm-line.HyperMD-list-line {
+  padding-block: var(--lp-list-space);
+}
+
+/* =========================================================
+   Code blocks (Live Preview)
+   Kept AFTER the heading/list rules and marked !important,
+   so a heading or list next to a code block keeps the gap.
+   ========================================================= */
+
+/* Space ABOVE the code block (on the line before it) */
+.markdown-source-view.mod-cm6 .cm-content > :has(+ .HyperMD-codeblock-begin) {
+  padding-bottom: max(var(--lp-block-gap), var(--lp-heading-after)) !important;
+}
+
+/* Space BELOW the code block (on the line after it) */
+.markdown-source-view.mod-cm6 .cm-content > .HyperMD-codeblock-end + * {
+  padding-top: max(var(--lp-block-gap), var(--lp-heading-space, 0px)) !important;
+}
+.markdown-source-view.mod-cm6 .cm-content > .HyperMD-codeblock-end + :not(.HyperMD-header) {
+  padding-top: var(--lp-block-gap) !important;
+}
+
+/* Breathing room INSIDE the code block */
+.markdown-source-view.mod-cm6 .HyperMD-codeblock-begin { padding-top: 0.5rem !important; }
+.markdown-source-view.mod-cm6 .HyperMD-codeblock-end   { padding-bottom: 0.5rem !important; }
+
+/* =========================================================
+   Callouts and embeds (Live Preview)
+   Same padding-on-neighbours trick; margins on these blocks
+   would confuse the editor's height measurement again.
+   ========================================================= */
+.markdown-source-view.mod-cm6 .cm-content > :has(+ .cm-callout, + .cm-embed-block) {
+  padding-bottom: var(--lp-block-gap) !important;
+}
+.markdown-source-view.mod-cm6 .cm-content > :is(.cm-callout, .cm-embed-block) + * {
+  padding-top: var(--lp-block-gap) !important;
+}
+
+/* =========================================================
+   File explorer: folder arrow on the right side
+   ========================================================= */
+.nav-folder-title {
+  justify-content: space-between;
+}
+.nav-folder-title .collapse-icon {
+  order: 2;
+  position: static;
+  margin-inline-start: auto !important;
+  margin-inline-end: 4px;
+}
+
+/* =========================================================
+   Bold inline title (the filename at the top of each note)
+   ========================================================= */
+body {
+  --inline-title-weight: 600;
+}
+.inline-title {
+  font-weight: 600 !important;
+}
