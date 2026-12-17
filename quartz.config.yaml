@@ -35,8 +35,6 @@ plugins:
   - source: "@quartz-community/footer"
     enabled: true
     options:
+      message: 'Licensed under <a href="/license">CC BY 4.0</a>'
       links:
         GitHub: https://github.com/MCHU-1999
-    layout:
-      position: footer
-      priority: 50
