@@ -1,5 +1,5 @@
 ---
-title: TBD
+title: 2026/11/06
 publish: true
 ---
 - CSTB, Project BDNB360 for facades + panoramas: [www.cstb.fr](https://www.cstb.fr/getmedia/49dd691b-94ba-44ef-9bb3-25da75d46036/Journee-de-la-Recherche-2026.pdf?#page=33)

@@ -1,5 +1,5 @@
 ---
-title: TBD
+title: IGN Change Detection Roadmap (EN)
 publish: true
 ---
 # IGN Technology Roadmap 2025–2035: Change Detection — English version

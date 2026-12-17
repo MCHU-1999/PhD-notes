@@ -25,3 +25,18 @@ plugins:
   # Ships in the default config but disabled; this turns it on.
   - source: "@quartz-community/explicit-publish"
     enabled: true
+  - source: "@quartz-community/table-of-contents"
+    enabled: true
+  - source: "@quartz-community/backlinks"
+    enabled: true
+  - source: "@quartz-community/graph"
+    enabled: false
+  # Footer
+  - source: "@quartz-community/footer"
+    enabled: true
+    options:
+      links:
+        GitHub: https://github.com/MCHU-1999
+    layout:
+      position: footer
+      priority: 50

@@ -1,5 +1,5 @@
 ---
-title: TBD
+title: IGN Articles (EN)
 publish: true
 ---
 > [!tip] 💡

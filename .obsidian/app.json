@@ -1,4 +1,5 @@
 {
   "settingsPopoutWindow": true,
-  "attachmentFolderPath": "./Attachments"
+  "attachmentFolderPath": "./attachments",
+  "alwaysUpdateLinks": true
 }

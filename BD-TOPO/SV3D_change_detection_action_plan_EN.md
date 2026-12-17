@@ -1,5 +1,5 @@
 ---
-title: TBD
+title: SV3D Planning (EN)
 publish: true
 ---
 # CHANGE DETECTION — Objectives and Action Plan for the SV3D, 2024–2025

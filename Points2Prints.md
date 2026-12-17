@@ -1,6 +1,6 @@
 ---
 title: TBD
-publish: true
+publish: false
 ---
 ```bash
 pixi run p2p-py pipeline points_to_prints \

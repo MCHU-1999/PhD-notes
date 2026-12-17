@@ -1,5 +1,5 @@
 ---
-title: TBD
+title: How to Jean-Zay
 publish: true
 ---
 **OS: redhat 9.6**

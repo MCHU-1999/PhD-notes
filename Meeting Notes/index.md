@@ -1,4 +1,4 @@
 ---
-title: TBD
+title: Meeting Notes
 publish: true
 ---

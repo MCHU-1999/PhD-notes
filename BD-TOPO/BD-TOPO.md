@@ -1,5 +1,5 @@
 ---
-title: TBD
+title: BD-TOPO
 publish: true
 ---
 **Abbreviations used:** FDR = *feuille de route* (roadmap) · DCHAN = *détection de changement* (change detection) · SV3D = IGN’s 3D vector data service · S1 2027 = first half of 2027 · *stage* = internship
@@ -44,7 +44,7 @@ Key resources:
 	- Translated PDF:  https://github.com/MCHU-1999/FR-to-EN/blob/main/output/batiment-bduni.en.pdf 
 - Also this article: [Tout savoir sur les bâtiments de la BD TOPO® et le lien avec le RNB | IGN | Aide | cartes.gouv.fr](https://cartes.gouv.fr/aide/fr/partenaires/ign/generalites-ign/actualites/2026-09-bd-topo-rnb/)
 	- Translated: 
-		[[BD-TOPO x RNB — notes]]
+		[[BD-TOPO x RNB]]
 
 ### On change detection and how it breaks down into steps
 At IGN, updates based on change detection follow the steps below, at least algorithmically, even if in practice some or all of the steps are merged (see [Synthèse_complète.pdf](https://ignf-my.sharepoint.com/:b:/r/personal/ming-chieh_hu_ign_fr/Documents/BD-TOPO/2026-06-05_Synth%C3%A8se_compl%C3%A8te.pdf?d=w76ceaf2f71c84273bfe134647ca54f05&csf=1&web=1&e=5nf59c), slides 6 and 7).

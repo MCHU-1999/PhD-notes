@@ -1,5 +1,5 @@
 ---
-title: TBD
+title: Types of Changes
 publish: true
 ---
 | Building in images | Footprint agrees | ALS agrees | Type              | What it is                                                                                                                                                | Interpretation          | Likelihood                                     |

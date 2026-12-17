@@ -6,7 +6,7 @@ publish: true
 - [x] Try running Pix2Poly
 - [x] Run MVS reconstruction
 - [x] Test roofer on type (c)
-- [x] Reporting/answering questions from the last meeting [Table](Change%20mapped%20to%20modalities)
+- [x] Reporting/answering questions from the last meeting [Table](change_types_mapping.md)
 - [x] Research reconstruction methods
 ## Testing Roofer on DIM point cloud
 - Point clouds were created by running **MicMac** within a given extent
@@ -28,7 +28,7 @@ publish: true
 	- ==In my opinion==: Reusing the roof planes is unnecessary, but we could use the already identified planes to help with Points2Prints algorithm. It is a known limitation that the method sometimes struggles to find good roof points hypothesis.
 - **Split change type (a) into 2?**
 	- It makes sense, it means all is good but the model is still bad.
-	- Splitting this case is like adding one more column `"Roof"` in the [Table](Change%20mapped%20to%20modalities), it will not add as many categories, as it's meaning is strongly correlated to the ALS column
+	- Splitting this case is like adding one more column `"Roof"` in the [Table](change_types_mapping.md), it will not add as many categories, as it's meaning is strongly correlated to the ALS column
 	- ==In my opinion==: Skip this for now.
 - **What if a subpart in a BuildingPart is re-usable?**
 	- ==In my opinion==: I want to put this question in type (b) change, i.e., how to do better registration if we see a re-usable part in it?

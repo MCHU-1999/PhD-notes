@@ -5,18 +5,9 @@
       "isHidden": false,
       "sortOrder": "default",
       "customOrder": [
-        "TEST3.md",
         "index.md",
-        "TEST2.md",
-        "TEST.md",
         "quartz.config.yaml",
         "Templates",
-        "Pasted image 20261216090707.png",
-        "Pasted image 20261216085834.png",
-        "Pasted image 20261215134120.png",
-        "Pasted image 20261215111713.png",
-        "Change mapped to modalities.md",
-        "16-12 Meeting.md",
         "PhD.md",
         "Meeting Notes",
         "BD-TOPO",
@@ -33,54 +24,48 @@
       "sortOrder": "default",
       "customOrder": [
         "BD-TOPO.md",
-        "BD-TOPO x RNB — notes.md",
+        "BD-TOPO x RNB.md",
         "BDUni for beginners.md",
         "ign_change_detection_articles_EN.md",
         "IGN_change_detection_roadmap_EN.md",
         "SV3D_change_detection_action_plan_EN.md"
       ]
     },
-    "BD-TOPO/BD-TOPO x RNB — notes.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1797005385209,
-      "mtime": 1794830400000
-    },
     "BD-TOPO/BD-TOPO.md": {
       "isPinned": false,
       "isHidden": false,
       "ctime": 1797005395731,
-      "mtime": 1797183349021
+      "mtime": 1797497240795
     },
     "BD-TOPO/BDUni for beginners.md": {
       "isPinned": false,
       "isHidden": false,
       "ctime": 1797005383202,
-      "mtime": 1794842340000
+      "mtime": 1797497215105
     },
     "BD-TOPO/IGN_change_detection_roadmap_EN.md": {
       "isPinned": false,
       "isHidden": false,
       "ctime": 1797005395209,
-      "mtime": 1794988320000
+      "mtime": 1797497199206
     },
     "BD-TOPO/SV3D_change_detection_action_plan_EN.md": {
       "isPinned": false,
       "isHidden": false,
       "ctime": 1797005393639,
-      "mtime": 1794988560000
+      "mtime": 1797497259301
     },
     "BD-TOPO/ign_change_detection_articles_EN.md": {
       "isPinned": false,
       "isHidden": false,
       "ctime": 1797005379162,
-      "mtime": 1794830340000
+      "mtime": 1797497171916
     },
     "Jean-Zay.md": {
       "isPinned": false,
       "isHidden": false,
       "ctime": 1797005349335,
-      "mtime": 1797342524594
+      "mtime": 1797497461404
     },
     "Meeting Notes": {
       "isPinned": false,
@@ -88,89 +73,85 @@
       "sortOrder": "default",
       "customOrder": [
         "index.md",
+        "change_types_mapping.md",
+        "16-12 Meeting.md",
         "1st Meeting - 07-10.md",
         "9-12 Meeting.md",
         "Meeting - 06-11.md",
         "Meeting - 14-10.md",
         "Meeting - 21-10.md",
-        "Meeting Notes.md",
-        "Re-align 26 Nov.md"
+        "Re-align 26 Nov.md",
+        "attachments"
       ]
     },
     "Meeting Notes/1st Meeting - 07-10.md": {
       "isPinned": false,
       "isHidden": false,
       "ctime": 1797005353837,
-      "mtime": 1791879900000
+      "mtime": 1797496288579
     },
     "Meeting Notes/9-12 Meeting.md": {
       "isPinned": false,
       "isHidden": false,
       "ctime": 1797005360507,
-      "mtime": 1796821920000
+      "mtime": 1797496288582
     },
     "Meeting Notes/Meeting - 06-11.md": {
       "isPinned": false,
       "isHidden": false,
       "ctime": 1797005357528,
-      "mtime": 1794816960000
+      "mtime": 1797496768072
     },
     "Meeting Notes/Meeting - 14-10.md": {
       "isPinned": false,
       "isHidden": false,
       "ctime": 1797005355689,
-      "mtime": 1792139460000
+      "mtime": 1797496288582
     },
     "Meeting Notes/Meeting - 21-10.md": {
       "isPinned": false,
       "isHidden": false,
       "ctime": 1797005356593,
-      "mtime": 1793181000000
-    },
-    "Meeting Notes/Meeting Notes.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1797005360517,
-      "mtime": 1797184677839
+      "mtime": 1797496288578
     },
     "Meeting Notes/Re-align 26 Nov.md": {
       "isPinned": false,
       "isHidden": false,
       "ctime": 1797005359207,
-      "mtime": 1796767380000
+      "mtime": 1797496288582
     },
     "MicMac": {
       "isPinned": false,
       "isHidden": false,
       "sortOrder": "default",
       "customOrder": [
-        "C3DC_PIMs2Mnt_outputs.md",
-        "MicMac.md"
+        "MicMac.md",
+        "C3DC_PIMs2Mnt_outputs.md"
       ]
     },
     "MicMac/C3DC_PIMs2Mnt_outputs.md": {
       "isPinned": false,
       "isHidden": false,
       "ctime": 1797005376200,
-      "mtime": 1794488760000
+      "mtime": 1797497472380
     },
     "MicMac/MicMac.md": {
       "isPinned": false,
       "isHidden": false,
       "ctime": 1797005376212,
-      "mtime": 1794486600000
+      "mtime": 1797497287302
     },
     "PhD.md": {
       "isPinned": true,
       "isHidden": false,
       "ctime": 1797005409433,
-      "mtime": 1797253954537
+      "mtime": 1797497354551
     },
     "Points2Prints.md": {
       "isPinned": false,
       "isHidden": false,
       "ctime": 1797005399327,
-      "mtime": 1796820840000
+      "mtime": 1797497429397
     },
     "README.md": {
       "isPinned": false,
@@ -182,43 +163,7 @@
       "isPinned": false,
       "isHidden": false,
       "ctime": 1797005370645,
-      "mtime": 1794827940000
-    },
-    "16-12 Meeting.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1797254569808,
-      "mtime": 1797415716764
-    },
-    "Change mapped to modalities.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1797267760797,
-      "mtime": 1797267795747
-    },
-    "Pasted image 20261215111713.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1797329833658,
-      "mtime": 1797329833658
-    },
-    "Pasted image 20261215134120.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1797338480437,
-      "mtime": 1797338480437
-    },
-    "Pasted image 20261216085834.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1797407914880,
-      "mtime": 1797407914880
-    },
-    "Pasted image 20261216090707.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1797408427689,
-      "mtime": 1797408427689
+      "mtime": 1797497434380
     },
     "Templates": {
       "isPinned": false,
@@ -234,43 +179,80 @@
       "isPinned": false,
       "isHidden": false,
       "ctime": 1797453053555,
-      "mtime": 1797453095452
+      "mtime": 1797496314551
     },
     "quartz.config.yaml": {
       "isPinned": false,
       "isHidden": false,
       "ctime": 1797457587361,
-      "mtime": 1797460336687
-    },
-    "TEST.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1797457688466,
-      "mtime": 1797457688878
-    },
-    "TEST2.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1797459859456,
-      "mtime": 1797459862921
+      "mtime": 1797497019110
     },
     "index.md": {
       "isPinned": false,
       "isHidden": false,
       "ctime": 1797460410819,
-      "mtime": 1797460419041
-    },
-    "TEST3.md": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1797460769508,
-      "mtime": 1797460769508
+      "mtime": 1797497324797
     },
     "Meeting Notes/index.md": {
       "isPinned": false,
       "isHidden": false,
       "ctime": 1797496040438,
-      "mtime": 1797496040858
+      "mtime": 1797496682871
+    },
+    "Meeting Notes/16-12 Meeting.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797254569808,
+      "mtime": 1797497520724
+    },
+    "BD-TOPO/BD-TOPO x RNB.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797005385209,
+      "mtime": 1797497225958
+    },
+    "Meeting Notes/attachments": {
+      "isPinned": false,
+      "isHidden": false,
+      "customOrder": [
+        "Pasted image 20261216090707.png",
+        "Pasted image 20261216085834.png",
+        "Pasted image 20261215134120.png",
+        "Pasted image 20261215111713.png"
+      ],
+      "sortOrder": "default",
+      "ctime": 1797497590945,
+      "mtime": 1797497590945
+    },
+    "Meeting Notes/attachments/Pasted image 20261216090707.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797408427689,
+      "mtime": 1797408427689
+    },
+    "Meeting Notes/attachments/Pasted image 20261216085834.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797407914880,
+      "mtime": 1797407914880
+    },
+    "Meeting Notes/attachments/Pasted image 20261215134120.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797338480437,
+      "mtime": 1797338480437
+    },
+    "Meeting Notes/attachments/Pasted image 20261215111713.png": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797329833658,
+      "mtime": 1797329833658
+    },
+    "Meeting Notes/change_types_mapping.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797267760797,
+      "mtime": 1797497506854
     }
   },
   "showHidden": false,

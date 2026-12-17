@@ -1,5 +1,5 @@
 ---
-title: TBD
+title: How to MicMac
 publish: true
 ---
 ## Glossary
