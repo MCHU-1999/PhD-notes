@@ -7,8 +7,8 @@ The **BDUni** is the production database, continuously fed by more than a hundre
 The **BD TOPO®** is one of the databases released to our users; it contains the topographic and address components of the RGE (*Référentiel à grande échelle*, the large-scale reference dataset). BD TOPO® is a subset of the BDUni, derived directly from it through a mechanism of views. To go from the BDUni to the BD TOPO®, some restructuring is applied to certain classes, with a daily refresh.
 Besides the BD TOPO®, the BDUni contains medium-scale data, data used exclusively by the cartography pipeline, metadata, and management data useful to the collectors.
 In database terms, “BDUni” refers to the single database that contains:
-- **In the **`**public**`** schema:** the raw production tables, which are never exposed directly outside IGN. These tables contain the data for all territories, in different projections.
-- **In the seven **`**bdtopo_xxx**`** schemas:** the views that make up the BD TOPO, one per territory with a uniform projection, which may be exposed directly outside IGN. Some views rely on intermediate data refreshed every day (external schema). The seven BD TOPO schemas are:
+- **In the `public` schema:** the raw production tables, which are never exposed directly outside IGN. These tables contain the data for all territories, in different projections.
+- **In the seven `bdtopo_xxx` schemas:** the views that make up the BD TOPO, one per territory with a uniform projection, which may be exposed directly outside IGN. Some views rely on intermediate data refreshed every day (external schema). The seven BD TOPO schemas are:
 	- `bdtopo_fxx`: Metropolitan France – projection 2154
 	- `bdtopo_glp`: Guadeloupe (with Saint-Martin and Saint-Barthélemy) – projection 5490
 	- `bdtopo_mtq`: Martinique – projection 5490
@@ -16,7 +16,7 @@ In database terms, “BDUni” refers to the single database that contains:
 	- `bdtopo_spm`: Saint-Pierre-and-Miquelon – projection 4467
 	- `bdtopo_reu`: La Réunion – projection 2975
 	- `bdtopo_myt`: Mayotte – projection 4471
-- **In the **`**documentation**`** schema:** the whole “metabase”, i.e. the tables describing the structure of the BDUni (the meta-model) and its documentation.
+- **In the `documentation` schema:** the whole “metabase”, i.e. the tables describing the structure of the BDUni (the meta-model) and its documentation.
 
 The other schemas are management schemas.
 The documentation is available here: [https://pomme.ign.fr/SV3D/Documentation-BDUni-v2/](https://pomme.ign.fr/SV3D/Documentation-BDUni-v2/). It clearly distinguishes what is released (BD TOPO®) from what is not.
@@ -102,20 +102,20 @@ The port is the default port, 32. *[Translator’s note: this is most likely a t
 
 See also the BDUni consultation page (section 2).
 ### Users / passwords
-- `**invite**`: can view the databases and almost all tables in the `public` schema.
-- `**pbm**`: can additionally create, modify or delete tables in the `pbm` schemas. Use of this account must be requested from the administrator.
-- `**gcvs311**`: reserved for transactions by the Ogre / GCVS / Gecoconcept modules, on the production database.
-- `**bduni**`: reserved for the database administrators.
+- **`invite`**: can view the databases and almost all tables in the `public` schema.
+- **`pbm`**: can additionally create, modify or delete tables in the `pbm` schemas. Use of this account must be requested from the administrator.
+- **`gcvs311`**: reserved for transactions by the Ogre / GCVS / Gecoconcept modules, on the production database.
+- **`bduni`**: reserved for the database administrators.
 
 ### Main schemas
-- `**public**`: the BDUni data
-- `**pbm**`: used for work by the OVT support unit
-- `**acid**`: used for ACID updates
-- `**partenaire**`: for storing partners’ data
-- `**suivi_production**`: used for production-progress metadata
-- `**bdtopo_xxx**`: data in BD TOPO® format, for territory xxx
-- `**recserveur**`: in the production database, location of the centralised reconciliation tables. Usable with the `recserveur` account; use of this account must be requested from the administrator.
-- `**datac**`** and **`**dtxxx**`: for DATAC data.
+- **`public`**: the BDUni data
+- **`pbm`**: used for work by the OVT support unit
+- **`acid`**: used for ACID updates
+- **`partenaire`**: for storing partners’ data
+- **`suivi_production`**: used for production-progress metadata
+- **`bdtopo_xxx`**: data in BD TOPO® format, for territory xxx
+- **`recserveur`**: in the production database, location of the centralised reconciliation tables. Usable with the `recserveur` account; use of this account must be requested from the administrator.
+- **`datac` and `dtxxx`**: for DATAC data.
 
 More details in “BDUni or BD TOPO” (section 1).
 
@@ -123,6 +123,6 @@ More details in “BDUni or BD TOPO” (section 1).
 ## 7. SV3D/OVT internal backups of the BDUni
 The data in the schemas `acid`, `agire`, `cir_temp`, `documentation`, `iris`, `navigabilité`, `partenaire`, `pbm`, `predif`, `processus_divers`, `ref_batiment`, `suivi_production`, `unlocode` and `zbdu` are backed up weekly into one (large) pgsql `.tar` file, by Jean.
 Some tables of the `suivi_production` schema are backed up daily by Pomme onto `store_sbv`, together with the Pomme backup, by Guillain. These tables are: `zipva_contenu_reference`, `zipva_emails`, `sql_email`, `carte_thematique`, `contrpredif_liste_acocher`.
-`**pbm**`** schema:**
+**`pbm` schema:**
 - Tables are cleaned up: they are prefixed with `z_` after three months, and deleted after another three months, **unless** the table comment contains something other than a date and is not empty.
 - Views and functions are never deleted.

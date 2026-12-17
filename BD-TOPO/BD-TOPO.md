@@ -22,11 +22,11 @@ In addition to the resources shared in the chat:
 - [2026-03-06_note_datationBati.pdf](https://ignf-my.sharepoint.com/:b:/r/personal/ming-chieh_hu_ign_fr/Documents/BD-TOPO/2026-03-06_note_datationBati.pdf?d=w4be76583789e4f6988d9525d87657ab1&csf=1&web=1&e=PbBpbP) (note on dating buildings), section 3.2, which briefly explains how genealogy is handled in the RNB.
 > [!note]+ Sum up
 > In Section 3.2 of `2026-03-06_note_datationBati.pdf`, building genealogy in the Référentiel National du Bâtiment (RNB) is managed using structured lineage fields that track parent-child relationships during structural changes:
-> - **Building Merges (*****Fusions*****)**:
+> - **Building Merges (*Fusions*)**:
 >     - When multiple buildings are combined into a new structure, a new building entry is generated with `event_type` set to `merge`.
 >     - The new building lists all predecessor building identifiers in an array attribute called `parent_buildings` (e.g. `["ID1", "ID2", "ID3"]`).
 >     - The new building is set to active (`is_active: 1`), while all original parent building entries are marked inactive (`is_active: 0`).
-> - **Building Splits (*****Scissions*****)**:
+> - **Building Splits (*Scissions*)**:
 >     - When a single building is divided into multiple units, the original parent building is deactivated (`is_active: 0`) with `event_type` set to `split`.
 >     - The resulting sub-buildings are created with `is_active: 1`, `event_type: split`, and cite the original building's identifier within their `parent_buildings` attribute.
 - The same document shows, in section 2.2, how things are currently handled in the BD Uni, and the difficulties this can cause.
@@ -75,12 +75,12 @@ What I noted were four methodologies:
 I’m available for any of the topics mentioned here. In particular, let me know if you see value in an intermediate presentation for the internship (a bibliography on genealogies?).
 ## What each document says?
 ### 1. `FdR_DCHAN_Rapport_intermédiaire_v2.5.5.pdf` (April 2024)
-- **Link: **[FdR_DCHAN_Rapport_intermédiaire_v2.5.5.pdf](https://ignf-my.sharepoint.com/:b:/r/personal/ming-chieh_hu_ign_fr/Documents/BD-TOPO/FdR_DCHAN_Rapport_interm%C3%A9diaire_v2.5.5.pdf?d=w16a2eb8f3f574f29802ae7984be7e325&csf=1&web=1&e=2MSIwI)
+- **Link:** [FdR_DCHAN_Rapport_intermédiaire_v2.5.5.pdf](https://ignf-my.sharepoint.com/:b:/r/personal/ming-chieh_hu_ign_fr/Documents/BD-TOPO/FdR_DCHAN_Rapport_interm%C3%A9diaire_v2.5.5.pdf?d=w16a2eb8f3f574f29802ae7984be7e325&csf=1&web=1&e=2MSIwI)
 - **Date**: 15 April 2024
 - **What it describes**: This is an **interim strategic roadmap** on automated change detection at IGN. It provides a scientific panorama of AI, optical, radar, and 3D change detection techniques, assesses the specific update needs across IGN's main geographic databases (such as BD Uni, RPG, OCS-GE, and LiDAR HD), reviews past internal experiments, and outlines recommendations and thematic workshops to guide IGN's long-term strategy.
 
 ### 2. `Objectifs_&_Plan_d_action_SV3D_DCHAN.pdf` (Mid-2024)
-- **Link: **[Objectifs_&_Plan_d_action_SV3D_DCHAN.pdf](https://ignf-my.sharepoint.com/:b:/r/personal/ming-chieh_hu_ign_fr/Documents/BD-TOPO/Objectifs_%26_Plan_d_action_SV3D_DCHAN.pdf?d=w061eaf23b53b449d8df8a3d8353b7589&csf=1&web=1&e=8J6AqV)
+- **Link:** [Objectifs_&_Plan_d_action_SV3D_DCHAN.pdf](https://ignf-my.sharepoint.com/:b:/r/personal/ming-chieh_hu_ign_fr/Documents/BD-TOPO/Objectifs_%26_Plan_d_action_SV3D_DCHAN.pdf?d=w061eaf23b53b449d8df8a3d8353b7589&csf=1&web=1&e=8J6AqV)
 - **Date**: Mid-2024 (Slide deck summarizing the April 2024 interim report)
 - **What it describes**: This is an **action plan presentation** tailored for the SV3D project team. It synthesises foundational definitions (distinguishing ground *changes* from dataset *discrepancies*), outlines core strategic goals (evaluating change detection tools, establishing the DCHAN product, and sharing mutualized technical blocks), and details operational governance structures such as the AI Network and LiDAR HD network.
 - Here’s the translation:
@@ -89,17 +89,17 @@ I’m available for any of the topics mentioned here. In particular, let me know
 	[[IGN_change_detection_roadmap_EN]]
 
 ### 3. `exemples_cas_datation_bati.pdf` (Late 2025 / Early 2026)
-- **Link: **[exemples_cas_datation_bati.pdf](https://ignf-my.sharepoint.com/:b:/r/personal/ming-chieh_hu_ign_fr/Documents/BD-TOPO/exemples_cas_datation_bati.pdf?d=wee221a195b524b56be9dc56a2574cea3&csf=1&web=1&e=5Le1Ub)
+- **Link:** [exemples_cas_datation_bati.pdf](https://ignf-my.sharepoint.com/:b:/r/personal/ming-chieh_hu_ign_fr/Documents/BD-TOPO/exemples_cas_datation_bati.pdf?d=wee221a195b524b56be9dc56a2574cea3&csf=1&web=1&e=5Le1Ub)
 - **Date**: Circa 2025–2026 (Companion case study document)
 - **What it describes**: A visual **casebook illustrating building dating edge cases** (*datation du bâti*) using multi-year aerial imagery (2013–2023). It details why assigning an exact "date of appearance" is complex in practice, presenting real-world scenarios such as foundation stages, building extensions, partial demolitions, and merged structures.
 
 ### 4. `2026-03-06_note_datationBati.pdf` (March 2026)
-- **Link: **[2026-03-06_note_datationBati.pdf](https://ignf-my.sharepoint.com/:b:/r/personal/ming-chieh_hu_ign_fr/Documents/BD-TOPO/2026-03-06_note_datationBati.pdf?d=w4be76583789e4f6988d9525d87657ab1&csf=1&web=1&e=JWawXb)
+- **Link:** [2026-03-06_note_datationBati.pdf](https://ignf-my.sharepoint.com/:b:/r/personal/ming-chieh_hu_ign_fr/Documents/BD-TOPO/2026-03-06_note_datationBati.pdf?d=w4be76583789e4f6988d9525d87657ab1&csf=1&web=1&e=JWawXb)
 - **Date**: 6 March 2026
 - **What it describes**: A targeted **technical note on building dating methodology**. It evaluates 2025 experiments by SV3D and IGNfab to date buildings using historical aerial image stacks. It establishes data modeling rules for extensions, partial destructions, building genealogy, and RNB database comparisons, while proposing five low-cost operational actions for IGN.
 
 ### 5. `2026-06-05_Synthèse_complète.pdf` (June 2026)
-- **Link: **[2026-06-05_Synthèse_complète.pdf](https://ignf-my.sharepoint.com/:b:/r/personal/ming-chieh_hu_ign_fr/Documents/BD-TOPO/2026-06-05_Synth%C3%A8se_compl%C3%A8te.pdf?d=w76ceaf2f71c84273bfe134647ca54f05&csf=1&web=1&e=IdGmgu)
+- **Link:** [2026-06-05_Synthèse_complète.pdf](https://ignf-my.sharepoint.com/:b:/r/personal/ming-chieh_hu_ign_fr/Documents/BD-TOPO/2026-06-05_Synth%C3%A8se_compl%C3%A8te.pdf?d=w76ceaf2f71c84273bfe134647ca54f05&csf=1&web=1&e=IdGmgu)
 - **Date**: 5 June 2026
 - **What it describes**: A **comprehensive investigation summary report** on IGN's change detection architecture. It establishes the practical **5-step operational workflow** (Detection → Alert Validation → Digitisation → Quality Check → Database Integration), evaluates continuous vs. user-driven update strategies, and addresses financial, resource, and organizational trade-offs.
 

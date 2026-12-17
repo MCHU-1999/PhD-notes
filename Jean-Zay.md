@@ -51,7 +51,7 @@ The first argument is what to send. The second is where it goes, relative to WOR
 	- `jzcp tiles datasets/` gives `datasets/tiles/...`
 	- `jzcp tiles/ datasets/` dumps the *contents* into `datasets/` directly
 - **rsync only creates the last folder in the path.** `jzcp x a/b/c/` fails if `a/b/` doesn't already exist on Jean Zay.
-- **Unlike the other two, **`**jzcp**`** doesn't pass on extra options** like `-n`.
+- **Unlike the other two, `jzcp` doesn't pass on extra options** like `-n`.
 
 ## Module
 ### The must loads
