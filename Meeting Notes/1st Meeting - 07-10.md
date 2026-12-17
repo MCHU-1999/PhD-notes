@@ -1,5 +1,6 @@
 ---
-notion-id: 3f14d8a9-b221-8015-b409-d895d68873df
+title: TBD
+publish: true
 ---
 > [!note]+ Administrative stuff
 > - Inria HR will contact to gimme access

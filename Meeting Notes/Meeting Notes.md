@@ -1,5 +1,6 @@
 ---
-notion-id: 3f24d8a9-b221-80fe-b9dd-f15af4a287d7
+title: TBD
+publish: true
 ---
 **[[1st Meeting - 07-10]]**
 **[[Meeting - 14-10]]**

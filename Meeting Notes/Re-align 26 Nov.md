@@ -1,5 +1,6 @@
 ---
-notion-id: 4254d8a9-b221-8038-9272-ed5bc79ef5ce
+title: TBD
+publish: true
 ---
 The very principle of this project:
 1. images are acquired more frequently but of lower geometric accuracy

@@ -1,3 +1,4 @@
 ---
-publish: false
+title: TBD
+publish: true
 ---

@@ -1,5 +1,6 @@
 ---
-notion-id: 22b4d8a9-b221-82a6-abeb-013525c08d8d
+title: TBD
+publish: true
 ---
 # CHANGE DETECTION — Objectives and Action Plan for the SV3D, 2024–2025
 *English translation of the IGN document “Détection du changement – Objectifs et plan d’action pour le SV3D – 2024-2025”, dated 5/12/2024 (31 pages). Figures are described in italics; acronyms are kept as in the original, with a glossary at the end.*

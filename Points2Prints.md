@@ -1,5 +1,6 @@
 ---
-notion-id: 4304d8a9-b221-80fd-9f9f-d3bc3b754a44
+title: TBD
+publish: true
 ---
 ```bash
 pixi run p2p-py pipeline points_to_prints \

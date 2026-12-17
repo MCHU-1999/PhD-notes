@@ -1,5 +1,6 @@
 ---
-notion-id: 4df4d8a9-b221-8230-b4a2-0132d45da07e
+title: TBD
+publish: true
 ---
 # IGN Technology Roadmap 2025–2035: Change Detection — English version
 *Source: IGN, “Feuille de route technologique 2025-2035 – Détection de changements”, May 2025, 7 pages.*[*https://www.ign.fr/files/default/2025-06/Feuille-de-route-IGN-Detection-de-changements.pdf*](https://www.ign.fr/files/default/2025-06/Feuille-de-route-IGN-Detection-de-changements.pdf)

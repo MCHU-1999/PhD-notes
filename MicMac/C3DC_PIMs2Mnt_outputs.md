@@ -1,5 +1,6 @@
 ---
-notion-id: cc44d8a9-b221-8217-b4ea-8187b94d3e70
+title: TBD
+publish: true
 ---
 ## Glossary
 Most of the cryptic names are French, MicMac comes from IGN (the French mapping agency), or deliberate jokes. **PIMs = Per Image Matchings**: MicMac computes one depth map per image, and the merged results come from those. The command list in [mm3d.cpp:629](https://app.notion.com/p/r-chieh/src/CBinaires/mm3d.cpp#L629) confirms this.

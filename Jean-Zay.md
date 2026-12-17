@@ -1,5 +1,6 @@
 ---
-notion-id: 4314d8a9-b221-805f-86d3-dda00fda62b2
+title: TBD
+publish: true
 ---
 **OS: redhat 9.6**
 ## File Sync

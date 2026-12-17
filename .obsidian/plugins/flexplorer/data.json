@@ -87,6 +87,7 @@
       "isHidden": false,
       "sortOrder": "default",
       "customOrder": [
+        "index.md",
         "1st Meeting - 07-10.md",
         "9-12 Meeting.md",
         "Meeting - 06-11.md",
@@ -264,6 +265,12 @@
       "isHidden": false,
       "ctime": 1797460769508,
       "mtime": 1797460769508
+    },
+    "Meeting Notes/index.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797496040438,
+      "mtime": 1797496040858
     }
   },
   "showHidden": false,

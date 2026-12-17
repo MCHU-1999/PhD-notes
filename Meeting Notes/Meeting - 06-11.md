@@ -1,5 +1,6 @@
 ---
-notion-id: 4014d8a9-b221-80ce-80b1-e3600c4dddd7
+title: TBD
+publish: true
 ---
 - CSTB, Project BDNB360 for facades + panoramas: [www.cstb.fr](https://www.cstb.fr/getmedia/49dd691b-94ba-44ef-9bb3-25da75d46036/Journee-de-la-Recherche-2026.pdf?#page=33)
 - BD TOPO documentation: [pomme.ign.fr](https://pomme.ign.fr/SV3D/Documentation-BDUni-v2/?id_classe=331)

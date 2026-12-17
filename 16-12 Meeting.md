@@ -1,3 +1,7 @@
+---
+title: TBD
+publish: true
+---
 ## Results since last meeting
 - [x] Try running Pix2Poly
 - [x] Run MVS reconstruction

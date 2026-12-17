@@ -1,5 +1,6 @@
 ---
-notion-id: 4064d8a9-b221-803a-b2e9-c8cda1bc853f
+title: TBD
+publish: true
 ---
 ### 1. Create an environment
 ```bash

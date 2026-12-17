@@ -1,5 +1,6 @@
 ---
-notion-id: 3f84d8a9-b221-80b8-a86e-e4c49919e02f
+title: TBD
+publish: true
 ---
 Done: 
 - Start building bibliography

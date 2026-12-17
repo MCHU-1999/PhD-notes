@@ -1,5 +1,6 @@
 ---
-notion-id: 41a4d8a9-b221-80f8-bf14-f2308855041a
+title: TBD
+publish: true
 ---
 **Abbreviations used:** FDR = *feuille de route* (roadmap) · DCHAN = *détection de changement* (change detection) · SV3D = IGN’s 3D vector data service · S1 2027 = first half of 2027 · *stage* = internship
 

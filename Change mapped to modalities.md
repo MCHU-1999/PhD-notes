@@ -1,3 +1,7 @@
+---
+title: TBD
+publish: true
+---
 | Building in images | Footprint agrees | ALS agrees | Type              | What it is                                                                                                                                                | Interpretation          | Likelihood                                     |
 | ------------------ | ---------------- | ---------- | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------- | ---------------------------------------------- |
 | ✓                  | ✓                | ✓          | **(a)**           | Unchanged, or both sources fine but the reconstruction wrong                                                                                              | —                       | Most common                                    |

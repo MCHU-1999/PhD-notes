@@ -1,5 +1,6 @@
 ---
-notion-id: 41a4d8a9-b221-806e-ad50-ef0a10837c58
+title: TBD
+publish: true
 ---
 ## Summary
 IGN is synchronising the buildings of BD TOPO with the RNB, the national building register, so every BD TOPO building carries a persistent RNB identifier. The changes start with the December 2026 edition and aim for a full match by end of 2027. The announcement was updated on 22 September 2026.

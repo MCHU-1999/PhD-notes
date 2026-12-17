@@ -1,5 +1,6 @@
 ---
-notion-id: 41a4d8a9-b221-807d-9ae4-ff85247bb363
+title: TBD
+publish: true
 ---
 > [!tip] 💡
 > Translated from the French originals in IGN’s internal magazine *Échanger*, issues 323 and 325. The two articles form a two-part series: the first asks what change detection covers, the second defines the vocabulary.

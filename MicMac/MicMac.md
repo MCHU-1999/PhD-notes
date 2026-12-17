@@ -1,5 +1,6 @@
 ---
-notion-id: 4144d8a9-b221-80a3-8f23-e0080b3a4c26
+title: TBD
+publish: true
 ---
 ```bash
 cd ~/Documents/projects/Toulouse_EO

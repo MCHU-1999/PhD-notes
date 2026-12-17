@@ -1,5 +1,6 @@
 ---
-notion-id: 38f4d8a9-b221-80b8-b73e-dcccfba70690
+title: TBD
+publish: true
 ---
 [[Accounts & Passwords]]
 [[Jean-Zay]]
