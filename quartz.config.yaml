@@ -15,6 +15,7 @@ configuration:
   ignorePatterns:
     - .obsidian
     - private
+    - Private
     - templates
     - Templates
     - .github

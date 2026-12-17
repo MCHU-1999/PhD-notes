@@ -5,6 +5,7 @@
       "isHidden": false,
       "sortOrder": "default",
       "customOrder": [
+        "Private",
         "index.md",
         "quartz.config.yaml",
         "Templates",
@@ -35,13 +36,13 @@
       "isPinned": false,
       "isHidden": false,
       "ctime": 1797005395731,
-      "mtime": 1797497240795
+      "mtime": 1797500693936
     },
     "BD-TOPO/BDUni for beginners.md": {
       "isPinned": false,
       "isHidden": false,
       "ctime": 1797005383202,
-      "mtime": 1797497215105
+      "mtime": 1797500693937
     },
     "BD-TOPO/IGN_change_detection_roadmap_EN.md": {
       "isPinned": false,
@@ -65,7 +66,7 @@
       "isPinned": false,
       "isHidden": false,
       "ctime": 1797005349335,
-      "mtime": 1797497461404
+      "mtime": 1797500693957
     },
     "Meeting Notes": {
       "isPinned": false,
@@ -107,7 +108,7 @@
       "isPinned": true,
       "isHidden": false,
       "ctime": 1797005409433,
-      "mtime": 1797497354551
+      "mtime": 1797510085269
     },
     "Points2Prints.md": {
       "isPinned": false,
@@ -147,7 +148,7 @@
       "isPinned": false,
       "isHidden": false,
       "ctime": 1797457587361,
-      "mtime": 1797497019110
+      "mtime": 1797510121245
     },
     "index.md": {
       "isPinned": false,
@@ -209,7 +210,7 @@
       "isPinned": false,
       "isHidden": false,
       "ctime": 1797005357528,
-      "mtime": 1797498621894
+      "mtime": 1797500693957
     },
     "Meeting Notes/2026-12-09.md": {
       "isPinned": false,
@@ -221,7 +222,7 @@
       "isPinned": false,
       "isHidden": false,
       "ctime": 1797254569808,
-      "mtime": 1797499643048
+      "mtime": 1797499940832
     },
     "Meeting Notes/2026-11-26.md": {
       "isPinned": false,
@@ -246,6 +247,22 @@
       "isHidden": false,
       "ctime": 1797499859740,
       "mtime": 1797499919446
+    },
+    "Private": {
+      "isPinned": false,
+      "isHidden": false,
+      "sortOrder": "default",
+      "customOrder": [
+        "Untitled.md"
+      ],
+      "ctime": 1797510128524,
+      "mtime": 1797510128524
+    },
+    "Private/Untitled.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797510140561,
+      "mtime": 1797510140561
     }
   },
   "showHidden": false,

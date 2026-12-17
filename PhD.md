@@ -2,12 +2,7 @@
 title: TBD
 publish: false
 ---
-[[Accounts & Passwords]]
 [[Jean-Zay]]
-[[Meeting Notes]]
-
----
-[[Bibliography]]
 [[UV]]
 [[MicMac]]
 [[BD-TOPO]]
