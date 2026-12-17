@@ -172,8 +172,9 @@
       "isHidden": false,
       "sortOrder": "default",
       "customOrder": [
+        "roofer-on-DIM-small.pdf",
+        "nn-and-data.pdf",
         "Pasted image 20261216090707.png",
-        "Pasted image 20261216085834.png",
         "Pasted image 20261215134120.png",
         "Pasted image 20261215111713.png"
       ],
@@ -185,12 +186,6 @@
       "isHidden": false,
       "ctime": 1797408427689,
       "mtime": 1797408427689
-    },
-    "Meeting Notes/attachments/Pasted image 20261216085834.png": {
-      "isPinned": false,
-      "isHidden": false,
-      "ctime": 1797407914880,
-      "mtime": 1797407914880
     },
     "Meeting Notes/attachments/Pasted image 20261215134120.png": {
       "isPinned": false,
@@ -214,19 +209,19 @@
       "isPinned": false,
       "isHidden": false,
       "ctime": 1797005357528,
-      "mtime": 1797498367655
+      "mtime": 1797498621894
     },
     "Meeting Notes/2026-12-09.md": {
       "isPinned": false,
       "isHidden": false,
       "ctime": 1797005360507,
-      "mtime": 1797498136480
+      "mtime": 1797498719727
     },
     "Meeting Notes/2026-12-16.md": {
       "isPinned": false,
       "isHidden": false,
       "ctime": 1797254569808,
-      "mtime": 1797498145063
+      "mtime": 1797499643048
     },
     "Meeting Notes/2026-11-26.md": {
       "isPinned": false,
@@ -239,6 +234,18 @@
       "isHidden": false,
       "ctime": 1797005355689,
       "mtime": 1797498580955
+    },
+    "Meeting Notes/attachments/nn-and-data.pdf": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797499348828,
+      "mtime": 1797499348828
+    },
+    "Meeting Notes/attachments/roofer-on-DIM-small.pdf": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797499859740,
+      "mtime": 1797499919446
     }
   },
   "showHidden": false,
